@@ -1,0 +1,11 @@
+// Program pertama dalam JawaC
+// Menampilkan pesan dan berhitung sederhana
+
+tampilke("Sugeng rawuh ing JawaC!");
+
+gawe jeneng = "Budi";
+tampilke(jeneng);
+
+gawe umur = 20;
+gawe tahun_lahir = 2024 - umur;
+tampilke(tahun_lahir);

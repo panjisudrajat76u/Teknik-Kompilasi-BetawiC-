@@ -1,0 +1,15 @@
+// Contoh kode yang akan dioptimasi kompiler
+
+// Constant folding: 3 + 4 * 2 dihitung langsung pas compile
+bikin x = 3 + 4;
+bikin y = 10 - 2;
+
+// Dead code removal: blok kagak dihapus karena kondisi selalu salah
+kalo (salah) {
+    ngomongin("ini kagak bakal jalan");
+} kagak {
+    ngomongin("ini yang jalan bro!");
+}
+
+ngomongin(x);
+ngomongin(y);

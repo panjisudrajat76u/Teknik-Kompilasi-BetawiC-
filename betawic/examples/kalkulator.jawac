@@ -1,0 +1,35 @@
+// Kalkulator sederhana dengan JawaC
+
+gawe a = 15;
+gawe b = 4;
+
+gawe tambah = a + b;
+gawe kurang = a - b;
+gawe kali   = a * b;
+gawe bagi   = a / b;
+
+tampilke("=== Kalkulator JawaC ===");
+tampilke(tambah);
+tampilke(kurang);
+tampilke(kali);
+tampilke(bagi);
+
+// Cek genap/ganjil menggunakan perulangan
+gawe n = 1;
+tampilke("Angka 1 sampai 10:");
+sajrone (n <= 10) {
+    tampilke(n);
+    n = n + 1;
+}
+
+// Percabangan bertingkat
+gawe nilai = 85;
+yen (nilai >= 90) {
+    tampilke("Predikat: A - Apik Banget");
+} liyane {
+    yen (nilai >= 75) {
+        tampilke("Predikat: B - Apik");
+    } liyane {
+        tampilke("Predikat: C - Cukup");
+    }
+}

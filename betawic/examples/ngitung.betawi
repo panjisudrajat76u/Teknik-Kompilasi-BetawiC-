@@ -1,0 +1,35 @@
+// Kalkulator ala Betawi
+
+bikin a = 15;
+bikin b = 4;
+
+bikin tambah = a + b;
+bikin kurang = a - b;
+bikin kali   = a * b;
+bikin bagi   = a / b;
+
+ngomongin("=== Kalkulator BetawiC ===");
+ngomongin(tambah);
+ngomongin(kurang);
+ngomongin(kali);
+ngomongin(bagi);
+
+// Ngitung 1 sampe 10
+ngomongin("Angka 1 sampe 10 nih:");
+bikin n = 1;
+selame (n <= 10) {
+    ngomongin(n);
+    n = n + 1;
+}
+
+// Ngecek nilai
+bikin nilai = 85;
+kalo (nilai >= 90) {
+    ngomongin("Wih, nilai lo A! Jago banget!");
+} kagak {
+    kalo (nilai >= 75) {
+        ngomongin("Lumayan, dapet B. Lanjut terus!");
+    } kagak {
+        ngomongin("Masih C nih, belajar lagi yuk!");
+    }
+}

@@ -1,0 +1,14 @@
+// Program pertama BetawiC
+// Ngucapin salam ala Betawi
+
+ngomongin("Halo, aye BetawiC!");
+ngomongin("Kompiler mini bahasa Betawi/Jakarta");
+
+bikin nama = "Juragan";
+bikin umur = 20;
+
+ngomongin(nama);
+ngomongin(umur);
+
+bikin tahun_lahir = 2024 - umur;
+ngomongin(tahun_lahir);

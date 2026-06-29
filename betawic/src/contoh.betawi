@@ -1,0 +1,24 @@
+// Contoh program BetawiC
+// Compiler Bahasa Betawi/Jakarta
+
+bikin nama = "Jakarta";
+bikin x = 10;
+bikin y = 20;
+bikin total = x + y;
+
+ngomongin(nama);
+ngomongin(total);
+
+kalo (total > 25) {
+    ngomongin("gede banget!");
+} kagak {
+    ngomongin("kecil nih");
+}
+
+bikin i = 1;
+selame (i <= 3) {
+    ngomongin(i);
+    i = i + 1;
+}
+
+ngomongin("Selesai, bro!");
